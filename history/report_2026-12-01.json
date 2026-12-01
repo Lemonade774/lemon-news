@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-01",
+  "update_time": "2026-12-01T23:32:15.804197+08:00",
+  "total_items": 55,
+  "selection_summary": {
+    "today_count": 2,
+    "backfill_count": 8,
+    "previous_day_top_count": 0,
+    "selected_count": 10,
+    "candidate_count": 55,
+    "dedupe_window_days": 7,
+    "max_backfill_days": 3
+  },
+  "top_items": [
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "publish_time": "2026-12-01",
+      "category": "AI 产业",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改 好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了 | 就下面这张曾在网上火出圈的 视觉错位图 | 丢给AI，短短几秒，人家愣是用代码重新画了一遍",
+      "importance_score": 8,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "today",
+      "is_backfill": false,
+      "companies": [
+        "百度"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "publish_time": "2026-12-01",
+      "category": "AI 产业",
+      "summary": "在Steam平台上，主动披露使用AI的新作占比，2024年还只有10 | 国内市场同样狂飙，2026年上半年，TapTap新发行的游戏中， 超过4000款借助AI制作 | 如果把视线转向在研项目与行业赛事，AI的渗透率更为夸张",
+      "importance_score": 7,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "AI 产业"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "today",
+      "is_backfill": false,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "publish_time": "2026-11-30",
+      "category": "模型动态",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "publish_time": "2026-11-30",
+      "category": "模型动态",
+      "summary": "Your browser does not support the audio element | Varun Mohan has spent years building tools for developers, and now leads Google Antigravity at Google DeepM...",
+      "importance_score": 7,
+      "keywords": [
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "publish_time": "2026-11-30",
+      "category": "AI 开发生态",
+      "summary": "An evaluation score tells us how often a model fails, but not how or why | Failure taxonomies help bridge this gap by organizing failures into a shared set o...",
+      "importance_score": 6,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "AI 开发生态"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "People must remain in control of the future",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "publish_time": "2026-11-30",
+      "category": "模型动态",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "We're rolling out a new 模型 training control for Search Services Hist",
+      "source": "Google AI",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "publish_time": "2026-11-30",
+      "category": "模型动态",
+      "summary": "We’re introducing a new setting that gives you more granular control over your data | This new setting will be rolling out globally over the coming months | ...",
+      "importance_score": 7,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513865.html",
+      "publish_time": "2026-11-30",
+      "category": "AI 产业",
+      "summary": "不用传统仿真器也不上真机训练 ，AI自己就能在虚拟世界里把抓取、折叠这些复杂技能给自学通了 | 要知道之前聊到世界模型，大家多少有点憋屈 | 模型大多只能用于策略评估，等机器人学好技能，再拉进来打分",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "机器人"
+      ],
+      "tags": [
+        "具身智能",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "embodied_ai",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "publish_time": "2026-11-30",
+      "category": "AI 开发生态",
+      "summary": "If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML | And if you ask me why, the answer is simple: Edge AI me...",
+      "importance_score": 6,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "AI 开发生态"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "8192张昇腾训出285B大模型！权重开源，32页训练手册全公开 2026-11-28",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "publish_time": "2026-11-28",
+      "category": "AI 产业",
+      "summary": "在国产软硬件体系里训练千亿级大模型，真的很少有人把底牌亮得这么彻底 | 0-29B-A4B 后， 中国电信 最近又放出一款千亿级主力开源模型—— 据悉，这款新模型不仅从头到尾靠 8192张昇腾910C 和 昇思MindSpore 训完，直接把 国芯训国模 的规模推到了千亿级 | 背后的技术报告，还进一步把架构选型...",
+      "importance_score": 8,
+      "keywords": [
+        "大模型"
+      ],
+      "tags": [
+        "模型发布",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "model_release",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    }
+  ]
+}

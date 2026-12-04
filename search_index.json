@@ -1,7 +1,160 @@
 {
-  "generated_at": "2026-12-01T23:32:15.949399+08:00",
-  "total_items": 1313,
+  "generated_at": "2026-12-04T08:45:33.746861+08:00",
+  "total_items": 1323,
   "items": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Product Manager, Gemini API Product Manager, Google Cloud Your browser does not support the audio element | Long-running agents often work across dozens, if ...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "publish_time": "2026-12-03",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publish_time": "2026-12-03",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "News from Google Team Your browser does not support the audio element | To keep you posted on our progress, we're doing a regular roundup of Google's most re...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "publish_time": "2026-12-03",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "summary": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录 | 这家数十年来在幕后支撑双11的数据库公司，把AI数据平台做成了新增量 | 这也是OceanBase 首次 正式对外披露融资信息",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "publish_time": "2026-12-03",
+      "report_date": "2026-12-04",
+      "track": "finance",
+      "topic": "ai_finance",
+      "importance_score": 8,
+      "tags": [
+        "AI × 金融",
+        "公司动态",
+        "融资与投资"
+      ]
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "We are seeing people use the Gemini app to manage their holiday tasks | These tools help you save time on shopping, planning, and preparing meals | You can t...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "publish_time": "2026-12-03",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "summary": "就在刚刚， 云计算一哥 （亚马逊云科技）很突然地就发了自家 首个 开源的前沿模型—— Amazon Ergo | 而且亚马逊云科技这次出手，多少是有点 美版DeepSeek 那味儿了 | 因为Ergo采用的是MoE架构，总参数量高达1",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publish_time": "2026-12-02",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "model_release",
+      "importance_score": 8,
+      "tags": [
+        "模型发布",
+        "大模型",
+        "公司动态"
+      ]
+    },
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "summary": "各个重磅议题全部交给了英伟达的副总裁们轮番登台讲解 | 不过，即便少了老黄标志性的个人秀，英伟达放出的大招一点没缩水 | GTC DC上， 英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publish_time": "2026-12-02",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "model_release",
+      "importance_score": 8,
+      "tags": [
+        "模型发布",
+        "模型更新",
+        "大模型"
+      ]
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflo",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publish_time": "2026-12-02",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "model_update",
+      "importance_score": 7,
+      "tags": [
+        "模型更新",
+        "大模型"
+      ]
+    },
+    {
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 2026-12-01",
+      "summary": "一个 尚未公开的内部研究版Claude模型，在没有任何人类预设定理的情况下，在格密码 （Lattice Cryptography） 领域拿下了四项理论突破 | 由于突破过于敏感，Anthropic在11月16日就将草案秘密呈交给了全球顶尖密码学家团队进行安全评估，直到今天才正式向全世界开源 | 格密码是人类为了抵...",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "publish_time": "2026-12-01",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 8,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security 工作",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "publish_time": "2026-12-02",
+      "report_date": "2026-12-04",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
     {
       "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
       "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改 好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了 | 就下面这张曾在网上火出圈的 视觉错位图 | 丢给AI，短短几秒，人家愣是用代码重新画了一遍",

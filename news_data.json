@@ -1,114 +1,27 @@
 {
-  "date": "2026-12-01",
-  "update_time": "2026-12-01T23:32:15.804197+08:00",
-  "total_items": 55,
+  "date": "2026-12-04",
+  "update_time": "2026-12-04T08:45:33.511933+08:00",
+  "total_items": 56,
   "selection_summary": {
-    "today_count": 2,
-    "backfill_count": 8,
+    "today_count": 0,
+    "backfill_count": 10,
     "previous_day_top_count": 0,
     "selected_count": 10,
-    "candidate_count": 55,
+    "candidate_count": 56,
     "dedupe_window_days": 7,
     "max_backfill_days": 3
   },
   "top_items": [
     {
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "publish_time": "2026-12-01",
-      "category": "AI 产业",
-      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改 好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了 | 就下面这张曾在网上火出圈的 视觉错位图 | 丢给AI，短短几秒，人家愣是用代码重新画了一遍",
-      "importance_score": 8,
-      "keywords": [
-        "AI",
-        "GPT"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "today",
-      "is_backfill": false,
-      "companies": [
-        "百度"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514008.html",
-      "publish_time": "2026-12-01",
-      "category": "AI 产业",
-      "summary": "在Steam平台上，主动披露使用AI的新作占比，2024年还只有10 | 国内市场同样狂飙，2026年上半年，TapTap新发行的游戏中， 超过4000款借助AI制作 | 如果把视线转向在研项目与行业赛事，AI的渗透率更为夸张",
-      "importance_score": 7,
-      "keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI 应用",
-        "AI 产业"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "today",
-      "is_backfill": false,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "publish_time": "2026-11-30",
-      "category": "模型动态",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Agent"
-      ],
-      "tags": [
-        "Agent",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "How agents are reshaping software engineering",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
       "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "publish_time": "2026-11-30",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "publish_time": "2026-12-03",
       "category": "模型动态",
-      "summary": "Your browser does not support the audio element | Varun Mohan has spent years building tools for developers, and now leads Google Antigravity at Google DeepM...",
+      "summary": "Product Manager, Gemini API Product Manager, Google Cloud Your browser does not support the audio element | Long-running agents often work across dozens, if ...",
       "importance_score": 7,
       "keywords": [
+        "Gemini",
         "Agent"
       ],
       "tags": [
@@ -126,43 +39,18 @@
       "companies": [
         "Google"
       ],
-      "products": [],
+      "products": [
+        "Gemini"
+      ],
       "financing": ""
     },
     {
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "publish_time": "2026-11-30",
-      "category": "AI 开发生态",
-      "summary": "An evaluation score tells us how often a model fails, but not how or why | Failure taxonomies help bridge this gap by organizing failures into a shared set o...",
-      "importance_score": 6,
-      "keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI 应用",
-        "AI 开发生态"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "ecosystem",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "People must remain in control of the future",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "source": "OpenAI",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "publish_time": "2026-11-30",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publish_time": "2026-12-03",
       "category": "模型动态",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation",
       "importance_score": 7,
       "keywords": [
         "AI",
@@ -187,12 +75,12 @@
       "financing": ""
     },
     {
-      "title": "We're rolling out a new 模型 training control for Search Services Hist",
+      "title": "The latest AI news we announced in November 2026",
       "source": "Google AI",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "publish_time": "2026-11-30",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "publish_time": "2026-12-03",
       "category": "模型动态",
-      "summary": "We’re introducing a new setting that gives you more granular control over your data | This new setting will be rolling out globally over the coming months | ...",
+      "summary": "News from Google Team Your browser does not support the audio element | To keep you posted on our progress, we're doing a regular roundup of Google's most re...",
       "importance_score": 7,
       "keywords": [
         "AI"
@@ -209,29 +97,31 @@
       "publish_time_source": "rss",
       "selection_reason": "recent_backfill",
       "is_backfill": true,
-      "companies": [],
+      "companies": [
+        "Google"
+      ],
       "products": [],
       "financing": ""
     },
     {
-      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513865.html",
-      "publish_time": "2026-11-30",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "publish_time": "2026-12-03",
       "category": "AI 产业",
-      "summary": "不用传统仿真器也不上真机训练 ，AI自己就能在虚拟世界里把抓取、折叠这些复杂技能给自学通了 | 要知道之前聊到世界模型，大家多少有点憋屈 | 模型大多只能用于策略评估，等机器人学好技能，再拉进来打分",
-      "importance_score": 7,
+      "summary": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录 | 这家数十年来在幕后支撑双11的数据库公司，把AI数据平台做成了新增量 | 这也是OceanBase 首次 正式对外披露融资信息",
+      "importance_score": 8,
       "keywords": [
         "AI",
-        "机器人"
+        "融资"
       ],
       "tags": [
-        "具身智能",
-        "大模型",
-        "公司动态"
+        "AI × 金融",
+        "公司动态",
+        "融资与投资"
       ],
-      "track": "industry",
-      "topic": "embodied_ai",
+      "track": "finance",
+      "topic": "ai_finance",
       "source_type": "media",
       "discovery_source": "",
       "corroboration_count": 1,
@@ -243,45 +133,81 @@
       "financing": ""
     },
     {
-      "title": "Edge AI in wonderland",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "publish_time": "2026-11-30",
-      "category": "AI 开发生态",
-      "summary": "If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML | And if you ask me why, the answer is simple: Edge AI me...",
-      "importance_score": 6,
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "publish_time": "2026-12-03",
+      "category": "模型动态",
+      "summary": "We are seeing people use the Gemini app to manage their holiday tasks | These tools help you save time on shopping, planning, and preparing meals | You can t...",
+      "importance_score": 7,
       "keywords": [
-        "AI"
+        "Gemini"
       ],
       "tags": [
         "AI 应用",
-        "AI 开发生态"
+        "大模型"
       ],
       "track": "industry",
       "topic": "ai_application",
-      "source_type": "ecosystem",
+      "source_type": "official",
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
       "selection_reason": "recent_backfill",
       "is_backfill": true,
       "companies": [],
-      "products": [],
+      "products": [
+        "Gemini"
+      ],
       "financing": ""
     },
     {
-      "title": "8192张昇腾训出285B大模型！权重开源，32页训练手册全公开 2026-11-28",
+      "title": "「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "publish_time": "2026-11-28",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publish_time": "2026-12-02",
       "category": "AI 产业",
-      "summary": "在国产软硬件体系里训练千亿级大模型，真的很少有人把底牌亮得这么彻底 | 0-29B-A4B 后， 中国电信 最近又放出一款千亿级主力开源模型—— 据悉，这款新模型不仅从头到尾靠 8192张昇腾910C 和 昇思MindSpore 训完，直接把 国芯训国模 的规模推到了千亿级 | 背后的技术报告，还进一步把架构选型...",
+      "summary": "就在刚刚， 云计算一哥 （亚马逊云科技）很突然地就发了自家 首个 开源的前沿模型—— Amazon Ergo | 而且亚马逊云科技这次出手，多少是有点 美版DeepSeek 那味儿了 | 因为Ergo采用的是MoE架构，总参数量高达1",
       "importance_score": 8,
       "keywords": [
-        "大模型"
+        "大模型",
+        "DeepSeek"
       ],
       "tags": [
         "模型发布",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "model_release",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "DeepSeek"
+      ],
+      "products": [
+        "DeepSeek"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 产业",
+      "summary": "各个重磅议题全部交给了英伟达的副总裁们轮番登台讲解 | 不过，即便少了老黄标志性的个人秀，英伟达放出的大招一点没缩水 | GTC DC上， 英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent",
+      "importance_score": 8,
+      "keywords": [
+        "Agent"
+      ],
+      "tags": [
+        "模型发布",
+        "模型更新",
         "大模型"
       ],
       "track": "industry",
@@ -292,7 +218,104 @@
       "publish_time_source": "article",
       "selection_reason": "recent_backfill",
       "is_backfill": true,
-      "companies": [],
+      "companies": [
+        "英伟达"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflo",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publish_time": "2026-12-02",
+      "category": "模型动态",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "模型更新",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "model_update",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 2026-12-01",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "publish_time": "2026-12-01",
+      "category": "AI 产业",
+      "summary": "一个 尚未公开的内部研究版Claude模型，在没有任何人类预设定理的情况下，在格密码 （Lattice Cryptography） 领域拿下了四项理论突破 | 由于突破过于敏感，Anthropic在11月16日就将草案秘密呈交给了全球顶尖密码学家团队进行安全评估，直到今天才正式向全世界开源 | 格密码是人类为了抵...",
+      "importance_score": 8,
+      "keywords": [
+        "Claude",
+        "Anthropic"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Anthropic"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security 工作",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "publish_time": "2026-12-02",
+      "category": "模型动态",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
       "products": [],
       "financing": ""
     }

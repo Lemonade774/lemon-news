@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-05",
+  "update_time": "2026-12-05T15:11:07.874619+08:00",
+  "total_items": 57,
+  "selection_summary": {
+    "today_count": 0,
+    "backfill_count": 5,
+    "previous_day_top_count": 5,
+    "selected_count": 10,
+    "candidate_count": 57,
+    "dedupe_window_days": 7,
+    "max_backfill_days": 3
+  },
+  "top_items": [
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publish_time": "2026-12-04",
+      "category": "模型动态",
+      "summary": "Learn how to request a quote",
+      "importance_score": 7,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 产业",
+      "summary": "有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置 | 群里被@直接接任务、跨群找同事对齐进度、读写云文档和多维表格，甚至还能直接钻进业务系统里查数、填台账、走审批～ 不信 | 先看它刚给我们交出来的一套上线物料—— 更离谱的是，中间不管换谁接手、临时改哪条规则，它都能顺着上下文往下接，甚至自己摸去...",
+      "importance_score": 7,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "AI 产业"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Ash: a leading Physical AI 模型 built for edge",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publish_time": "2026-12-04",
+      "category": "AI 开发生态",
+      "summary": "While a robot's low-level controls run on board, the AI models driving them often can't | The cloud is the usual workaround, but it ties every decision to a ...",
+      "importance_score": 6,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "LibTV桌面端正式上线：本地素材直连、Agent调用专业软件，还能一键部署MiniMax H3",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/libtv-desktop-release",
+      "publish_time": "2026-12-03",
+      "category": "AI 资讯",
+      "summary": "2026年12月3日，LiblibAI（哩布哩布AI）旗下的AI影视创作平台LibTV正式推出桌面端 LibTV Desktop ，支持macOS与Windows | 官方将其定位为面向大规模制作、重度交付的专业影视团队的创作工具，并提出“0摩擦，满血创作”的产品主题 | 在此之前，LibTV已于2026年3月上...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "AI 应用",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "MiniMax"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publish_time": "2026-12-02",
+      "category": "模型动态",
+      "summary": "Dots are now available with ChatGPT Plus worldwide | Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at ...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 产业",
+      "summary": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录 | 这家数十年来在幕后支撑双11的数据库公司，把AI数据平台做成了新增量 | 这也是OceanBase 首次 正式对外披露融资信息",
+      "importance_score": 8,
+      "keywords": [
+        "AI",
+        "融资"
+      ],
+      "tags": [
+        "AI × 金融",
+        "公司动态",
+        "融资与投资"
+      ],
+      "track": "finance",
+      "topic": "ai_finance",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 产业",
+      "summary": "就在刚刚， 云计算一哥 （亚马逊云科技）很突然地就发了自家 首个 开源的前沿模型—— Amazon Ergo | 而且亚马逊云科技这次出手，多少是有点 美版DeepSeek 那味儿了 | 因为Ergo采用的是MoE架构，总参数量高达1",
+      "importance_score": 8,
+      "keywords": [
+        "大模型",
+        "DeepSeek"
+      ],
+      "tags": [
+        "模型发布",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "model_release",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "DeepSeek"
+      ],
+      "products": [
+        "DeepSeek"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 产业",
+      "summary": "各个重磅议题全部交给了英伟达的副总裁们轮番登台讲解 | 不过，即便少了老黄标志性的个人秀，英伟达放出的大招一点没缩水 | GTC DC上， 英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent",
+      "importance_score": 8,
+      "keywords": [
+        "Agent"
+      ],
+      "tags": [
+        "模型发布",
+        "模型更新",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "model_release",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "英伟达"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "publish_time": "2026-12-03",
+      "category": "模型动态",
+      "summary": "Product Manager, Gemini API Product Manager, Google Cloud Your browser does not support the audio element | Long-running agents often work across dozens, if ...",
+      "importance_score": 7,
+      "keywords": [
+        "Gemini",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publish_time": "2026-12-03",
+      "category": "模型动态",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    }
+  ]
+}

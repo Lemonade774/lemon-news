@@ -1,86 +1,24 @@
 {
-  "date": "2026-12-04",
-  "update_time": "2026-12-04T08:45:33.511933+08:00",
-  "total_items": 56,
+  "date": "2026-12-05",
+  "update_time": "2026-12-05T15:11:07.874619+08:00",
+  "total_items": 57,
   "selection_summary": {
     "today_count": 0,
-    "backfill_count": 10,
-    "previous_day_top_count": 0,
+    "backfill_count": 5,
+    "previous_day_top_count": 5,
     "selected_count": 10,
-    "candidate_count": 56,
+    "candidate_count": 57,
     "dedupe_window_days": 7,
     "max_backfill_days": 3
   },
   "top_items": [
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "publish_time": "2026-12-03",
-      "category": "模型动态",
-      "summary": "Product Manager, Gemini API Product Manager, Google Cloud Your browser does not support the audio element | Long-running agents often work across dozens, if ...",
-      "importance_score": 7,
-      "keywords": [
-        "Gemini",
-        "Agent"
-      ],
-      "tags": [
-        "Agent",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "Google"
-      ],
-      "products": [
-        "Gemini"
-      ],
-      "financing": ""
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "title": "Expanding AI access for California’s public servants",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "publish_time": "2026-12-03",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publish_time": "2026-12-04",
       "category": "模型动态",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "The latest AI news we announced in November 2026",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-      "publish_time": "2026-12-03",
-      "category": "模型动态",
-      "summary": "News from Google Team Your browser does not support the audio element | To keep you posted on our progress, we're doing a regular roundup of Google's most re...",
+      "summary": "Learn how to request a quote",
       "importance_score": 7,
       "keywords": [
         "AI"
@@ -97,10 +35,123 @@
       "publish_time_source": "rss",
       "selection_reason": "recent_backfill",
       "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 产业",
+      "summary": "有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置 | 群里被@直接接任务、跨群找同事对齐进度、读写云文档和多维表格，甚至还能直接钻进业务系统里查数、填台账、走审批～ 不信 | 先看它刚给我们交出来的一套上线物料—— 更离谱的是，中间不管换谁接手、临时改哪条规则，它都能顺着上下文往下接，甚至自己摸去...",
+      "importance_score": 7,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "AI 产业"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Ash: a leading Physical AI 模型 built for edge",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publish_time": "2026-12-04",
+      "category": "AI 开发生态",
+      "summary": "While a robot's low-level controls run on board, the AI models driving them often can't | The cloud is the usual workaround, but it ties every decision to a ...",
+      "importance_score": 6,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "LibTV桌面端正式上线：本地素材直连、Agent调用专业软件，还能一键部署MiniMax H3",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/libtv-desktop-release",
+      "publish_time": "2026-12-03",
+      "category": "AI 资讯",
+      "summary": "2026年12月3日，LiblibAI（哩布哩布AI）旗下的AI影视创作平台LibTV正式推出桌面端 LibTV Desktop ，支持macOS与Windows | 官方将其定位为面向大规模制作、重度交付的专业影视团队的创作工具，并提出“0摩擦，满血创作”的产品主题 | 在此之前，LibTV已于2026年3月上...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "AI 应用",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
       "companies": [
-        "Google"
+        "MiniMax"
       ],
       "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publish_time": "2026-12-02",
+      "category": "模型动态",
+      "summary": "Dots are now available with ChatGPT Plus worldwide | Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at ...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [
+        "ChatGPT"
+      ],
       "financing": ""
     },
     {
@@ -126,39 +177,10 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [],
       "products": [],
-      "financing": ""
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "publish_time": "2026-12-03",
-      "category": "模型动态",
-      "summary": "We are seeing people use the Gemini app to manage their holiday tasks | These tools help you save time on shopping, planning, and preparing meals | You can t...",
-      "importance_score": 7,
-      "keywords": [
-        "Gemini"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [
-        "Gemini"
-      ],
       "financing": ""
     },
     {
@@ -184,7 +206,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "DeepSeek"
@@ -216,7 +238,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "英伟达"
@@ -225,77 +247,44 @@
       "financing": ""
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflo",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "publish_time": "2026-12-02",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "publish_time": "2026-12-03",
       "category": "模型动态",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin",
+      "summary": "Product Manager, Gemini API Product Manager, Google Cloud Your browser does not support the audio element | Long-running agents often work across dozens, if ...",
       "importance_score": 7,
       "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
+        "Gemini",
+        "Agent"
       ],
       "tags": [
-        "模型更新",
+        "Agent",
         "大模型"
       ],
       "track": "industry",
-      "topic": "model_update",
+      "topic": "agent",
       "source_type": "official",
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
-        "OpenAI"
+        "Google"
       ],
       "products": [
-        "ChatGPT"
+        "Gemini"
       ],
       "financing": ""
     },
     {
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 2026-12-01",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514115.html",
-      "publish_time": "2026-12-01",
-      "category": "AI 产业",
-      "summary": "一个 尚未公开的内部研究版Claude模型，在没有任何人类预设定理的情况下，在格密码 （Lattice Cryptography） 领域拿下了四项理论突破 | 由于突破过于敏感，Anthropic在11月16日就将草案秘密呈交给了全球顶尖密码学家团队进行安全评估，直到今天才正式向全世界开源 | 格密码是人类为了抵...",
-      "importance_score": 8,
-      "keywords": [
-        "Claude",
-        "Anthropic"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "Anthropic"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "financing": ""
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security 工作",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "publish_time": "2026-12-02",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publish_time": "2026-12-03",
       "category": "模型动态",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation",
       "importance_score": 7,
       "keywords": [
         "AI",
@@ -311,7 +300,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "OpenAI"

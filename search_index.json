@@ -1,7 +1,159 @@
 {
-  "generated_at": "2026-12-10T22:02:37.780561+08:00",
-  "total_items": 1338,
+  "generated_at": "2026-12-11T22:38:48.242725+08:00",
+  "total_items": 1344,
   "items": [
+    {
+      "title": "国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了 | 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的 | 而我们一开始交给AI的，也就只有一张照片",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "publish_time": "2026-12-11",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks | 2 Astra matched expert results on some simpler molecular structures",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "publish_time": "2026-12-10",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code | This collaboration builds on earlier research w...",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publish_time": "2026-12-10",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 6,
+      "tags": [
+        "AI 应用",
+        "AI 开发生态"
+      ]
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 2026-12-09",
+      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5 | 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，...",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型",
+        "公司动态"
+      ]
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "publish_time": "2026-12-08",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Millennium expands access to OpenAI 模型 and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement | OpenAI engineers will continue working with the investment firm’s teams",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publish_time": "2026-12-08",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "summary": "站在岁末，回望2026年，AI圈最出圈的一个词，或许是 “养龙虾” | 年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI | AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 8,
+      "tags": [
+        "Agent",
+        "AI 应用",
+        "公司动态"
+      ]
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "To get started today, open an eligible coding agent's settings and connect your personal Google AI Ultra plan",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to he",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-11",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition",
       "summary": "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family | It comes in two sizes: TranscribePsy2-0 ...",
@@ -30,67 +182,6 @@
       "tags": [
         "AI 应用",
         "AI 开发生态"
-      ]
-    },
-    {
-      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-      "summary": "站在岁末，回望2026年，AI圈最出圈的一个词，或许是 “养龙虾” | 年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI | AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516096.html",
-      "publish_time": "2026-12-09",
-      "report_date": "2026-12-10",
-      "track": "industry",
-      "topic": "agent",
-      "importance_score": 8,
-      "tags": [
-        "Agent",
-        "AI 应用",
-        "公司动态"
-      ]
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "publish_time": "2026-12-09",
-      "report_date": "2026-12-10",
-      "track": "industry",
-      "topic": "agent",
-      "importance_score": 7,
-      "tags": [
-        "Agent",
-        "大模型"
-      ]
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "To get started today, open an eligible coding agent's settings and connect your personal Google AI Ultra plan",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "publish_time": "2026-12-09",
-      "report_date": "2026-12-10",
-      "track": "industry",
-      "topic": "agent",
-      "importance_score": 7,
-      "tags": [
-        "Agent",
-        "大模型"
-      ]
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to he",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "publish_time": "2026-12-09",
-      "report_date": "2026-12-10",
-      "track": "industry",
-      "topic": "ai_application",
-      "importance_score": 7,
-      "tags": [
-        "AI 应用",
-        "大模型"
       ]
     },
     {

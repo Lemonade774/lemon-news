@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-10",
-  "update_time": "2026-12-10T22:02:37.619562+08:00",
-  "total_items": 61,
+  "date": "2026-12-11",
+  "update_time": "2026-12-11T22:38:48.113350+08:00",
+  "total_items": 56,
   "selection_summary": {
-    "today_count": 2,
-    "backfill_count": 8,
-    "previous_day_top_count": 0,
+    "today_count": 1,
+    "backfill_count": 5,
+    "previous_day_top_count": 4,
     "selected_count": 10,
-    "candidate_count": 61,
+    "candidate_count": 56,
     "dedupe_window_days": 7,
     "max_backfill_days": 3
   },
   "top_items": [
     {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, ",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "publish_time": "2026-12-10",
-      "category": "AI 开发生态",
-      "summary": "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family | It comes in two sizes: TranscribePsy2-0 ...",
-      "importance_score": 6,
+      "title": "国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 产业",
+      "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了 | 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的 | 而我们一开始交给AI的，也就只有一张照片",
+      "importance_score": 7,
       "keywords": [
         "AI"
       ],
       "tags": [
         "AI 应用",
-        "AI 开发生态"
+        "大模型"
       ],
       "track": "industry",
       "topic": "ai_application",
-      "source_type": "ecosystem",
+      "source_type": "media",
       "discovery_source": "",
       "corroboration_count": 1,
-      "publish_time_source": "rss",
+      "publish_time_source": "article",
       "selection_reason": "today",
       "is_backfill": false,
       "companies": [],
@@ -40,12 +40,42 @@
       "financing": ""
     },
     {
-      "title": "开启, Standardized Reporting for EU AI Office’s Harmful Manipulation E",
+      "title": "Reconstructing molecular structures with AI",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "publish_time": "2026-12-10",
+      "category": "模型动态",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks | 2 Astra matched expert results on some simpler molecular structures",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
       "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "publish_time": "2026-12-10",
       "category": "AI 开发生态",
-      "summary": "AI , and Princeton University , commissioned by the European AI Office",
+      "summary": "Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code | This collaboration builds on earlier research w...",
       "importance_score": 6,
       "keywords": [
         "AI"
@@ -60,10 +90,109 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "today",
-      "is_backfill": false,
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 2026-12-09",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 产业",
+      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5 | 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，...",
+      "importance_score": 7,
+      "keywords": [
+        "大模型",
+        "Claude",
+        "Anthropic",
+        "智能体"
+      ],
+      "tags": [
+        "Agent",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Anthropic",
+        "MiniMax"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "publish_time": "2026-12-08",
+      "category": "模型动态",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
       "companies": [],
       "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Millennium expands access to OpenAI 模型 and expertise",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "publish_time": "2026-12-08",
+      "category": "模型动态",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement | OpenAI engineers will continue working with the investment firm’s teams",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
       "financing": ""
     },
     {
@@ -89,7 +218,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [],
       "products": [],
@@ -118,7 +247,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "OpenAI"
@@ -148,7 +277,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "Google"
@@ -179,7 +308,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "OpenAI"
@@ -187,119 +316,6 @@
       "products": [
         "ChatGPT"
       ],
-      "financing": ""
-    },
-    {
-      "title": "How much water and electricity does AI use",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "publish_time": "2026-12-09",
-      "category": "模型动态",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries | Explore the findings, methodology and limits",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "GPT"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [
-        "ChatGPT"
-      ],
-      "financing": ""
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "publish_time": "2026-12-09",
-      "category": "模型动态",
-      "summary": "AI serves as a compass, not the captain | Read more about Policy Compass and our broader AI initiatives in South Africa on the Google Africa blog",
-      "importance_score": 7,
-      "keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "Google"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "publish_time": "2026-12-09",
-      "category": "AI 开发生态",
-      "summary": "Three pull requests in cuga-agent still wait for a review | Since yesterday, contributors opened six PRs and eight issues | The CUGA maintainers know this be...",
-      "importance_score": 6,
-      "keywords": [
-        "AI",
-        "Agent"
-      ],
-      "tags": [
-        "Agent"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "ecosystem",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "Can Your Agent's 记忆 Find Answer? Introducing recall-eval",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "publish_time": "2026-12-09",
-      "category": "AI 开发生态",
-      "summary": "Coding agents are goldfish, and memory tools keep them consistent between sessions | To improve our own, funes , we needed a benchmark | Because they contain...",
-      "importance_score": 6,
-      "keywords": [
-        "AI",
-        "Agent"
-      ],
-      "tags": [
-        "Agent"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "ecosystem",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
       "financing": ""
     }
   ]

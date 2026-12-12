@@ -1,14 +1,106 @@
 {
-  "generated_at": "2026-12-11T22:38:48.242725+08:00",
-  "total_items": 1344,
+  "generated_at": "2026-12-12T22:27:58.558729+08:00",
+  "total_items": 1349,
   "items": [
+    {
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "summary": "jpg） 讲真，其实自打 Personal Agent 概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent | 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我 尽孝 了 | 本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "publish_time": "2026-12-12",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "AI 应用"
+      ]
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "summary": "当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗 | AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破 | 同时，通用智能正在向机器人专用模型承担的领域延伸",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publish_time": "2026-12-12",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "embodied_ai",
+      "importance_score": 8,
+      "tags": [
+        "具身智能",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6 | 3 Astra, our new flagship model for your hardest work",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publish_time": "2026-12-11",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "OpenAI发布GPT-6.3 Astra：新增持久模式可连续工作超一天，原生支持音视频理解",
+      "summary": "2026年12月11日，OpenAI发布新一代旗舰推理模型 GPT-6 | 3 Astra已开始在ChatGPT、Codex与API中陆续上线 | 3 Astra的API模型名为gpt-6",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/gpt-6-3-astra-release",
+      "publish_time": "2026-12-11",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型",
+        "公司动态"
+      ]
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber | Its browser engineers assess the findings and review fixes befor...",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publish_time": "2026-12-11",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "summary": "站在岁末，回望2026年，AI圈最出圈的一个词，或许是 “养龙虾” | 年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI | AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 8,
+      "tags": [
+        "Agent",
+        "AI 应用",
+        "公司动态"
+      ]
+    },
     {
       "title": "国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
       "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了 | 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的 | 而我们一开始交给AI的，也就只有一张照片",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/516571.html",
       "publish_time": "2026-12-11",
-      "report_date": "2026-12-11",
+      "report_date": "2026-12-12",
       "track": "industry",
       "topic": "ai_application",
       "importance_score": 7,
@@ -23,12 +115,43 @@
       "source": "OpenAI",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "publish_time": "2026-12-10",
-      "report_date": "2026-12-11",
+      "report_date": "2026-12-12",
       "track": "industry",
       "topic": "ai_application",
       "importance_score": 7,
       "tags": [
         "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 2026-12-09",
+      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5 | 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，...",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型",
+        "公司动态"
+      ]
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publish_time": "2026-12-09",
+      "report_date": "2026-12-12",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
         "大模型"
       ]
     },
@@ -45,22 +168,6 @@
       "tags": [
         "AI 应用",
         "AI 开发生态"
-      ]
-    },
-    {
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 2026-12-09",
-      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5 | 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，...",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "publish_time": "2026-12-09",
-      "report_date": "2026-12-11",
-      "track": "industry",
-      "topic": "agent",
-      "importance_score": 7,
-      "tags": [
-        "Agent",
-        "大模型",
-        "公司动态"
       ]
     },
     {
@@ -90,37 +197,6 @@
       "importance_score": 7,
       "tags": [
         "AI 应用",
-        "大模型"
-      ]
-    },
-    {
-      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-      "summary": "站在岁末，回望2026年，AI圈最出圈的一个词，或许是 “养龙虾” | 年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI | AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516096.html",
-      "publish_time": "2026-12-09",
-      "report_date": "2026-12-11",
-      "track": "industry",
-      "topic": "agent",
-      "importance_score": 8,
-      "tags": [
-        "Agent",
-        "AI 应用",
-        "公司动态"
-      ]
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "publish_time": "2026-12-09",
-      "report_date": "2026-12-11",
-      "track": "industry",
-      "topic": "agent",
-      "importance_score": 7,
-      "tags": [
-        "Agent",
         "大模型"
       ]
     },

@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-11",
-  "update_time": "2026-12-11T22:38:48.113350+08:00",
-  "total_items": 56,
+  "date": "2026-12-12",
+  "update_time": "2026-12-12T22:27:58.359083+08:00",
+  "total_items": 59,
   "selection_summary": {
-    "today_count": 1,
-    "backfill_count": 5,
-    "previous_day_top_count": 4,
+    "today_count": 2,
+    "backfill_count": 3,
+    "previous_day_top_count": 5,
     "selected_count": 10,
-    "candidate_count": 56,
+    "candidate_count": 59,
     "dedupe_window_days": 7,
     "max_backfill_days": 3
   },
   "top_items": [
     {
-      "title": "国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "publish_time": "2026-12-11",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "publish_time": "2026-12-12",
       "category": "AI 产业",
-      "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了 | 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的 | 而我们一开始交给AI的，也就只有一张照片",
+      "summary": "jpg） 讲真，其实自打 Personal Agent 概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent | 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我 尽孝 了 | 本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：",
       "importance_score": 7,
       "keywords": [
-        "AI"
+        "Agent"
       ],
       "tags": [
-        "AI 应用",
-        "大模型"
+        "Agent",
+        "AI 应用"
       ],
       "track": "industry",
-      "topic": "ai_application",
+      "topic": "agent",
       "source_type": "media",
       "discovery_source": "",
       "corroboration_count": 1,
@@ -40,110 +40,43 @@
       "financing": ""
     },
     {
-      "title": "Reconstructing molecular structures with AI",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "publish_time": "2026-12-10",
-      "category": "模型动态",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks | 2 Astra matched expert results on some simpler molecular structures",
-      "importance_score": 7,
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 产业",
+      "summary": "当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗 | AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破 | 同时，通用智能正在向机器人专用模型承担的领域延伸",
+      "importance_score": 8,
       "keywords": [
+        "大模型",
         "AI",
-        "OpenAI"
+        "机器人"
       ],
       "tags": [
-        "AI 应用",
+        "具身智能",
         "大模型"
       ],
       "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "publish_time": "2026-12-10",
-      "category": "AI 开发生态",
-      "summary": "Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code | This collaboration builds on earlier research w...",
-      "importance_score": 6,
-      "keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI 应用",
-        "AI 开发生态"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "ecosystem",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "Google"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 2026-12-09",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "publish_time": "2026-12-09",
-      "category": "AI 产业",
-      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5 | 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，...",
-      "importance_score": 7,
-      "keywords": [
-        "大模型",
-        "Claude",
-        "Anthropic",
-        "智能体"
-      ],
-      "tags": [
-        "Agent",
-        "大模型",
-        "公司动态"
-      ],
-      "track": "industry",
-      "topic": "agent",
+      "topic": "embodied_ai",
       "source_type": "media",
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "Anthropic",
-        "MiniMax"
-      ],
-      "products": [
-        "Claude"
-      ],
+      "selection_reason": "today",
+      "is_backfill": false,
+      "companies": [],
+      "products": [],
       "financing": ""
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "title": "Introducing GPT‑6.3 Astra",
       "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "publish_time": "2026-12-08",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publish_time": "2026-12-11",
       "category": "模型动态",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak",
+      "summary": "We’re introducing GPT‑6 | 3 Astra, our new flagship model for your hardest work",
       "importance_score": 7,
       "keywords": [
-        "AI",
         "GPT"
       ],
       "tags": [
@@ -163,17 +96,49 @@
       "financing": ""
     },
     {
-      "title": "Millennium expands access to OpenAI 模型 and expertise",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "publish_time": "2026-12-08",
-      "category": "模型动态",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement | OpenAI engineers will continue working with the investment firm’s teams",
+      "title": "OpenAI发布GPT-6.3 Astra：新增持久模式可连续工作超一天，原生支持音视频理解",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/gpt-6-3-astra-release",
+      "publish_time": "2026-12-11",
+      "category": "AI 资讯",
+      "summary": "2026年12月11日，OpenAI发布新一代旗舰推理模型 GPT-6 | 3 Astra已开始在ChatGPT、Codex与API中陆续上线 | 3 Astra的API模型名为gpt-6",
       "importance_score": 7,
       "keywords": [
         "AI",
         "GPT",
         "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publish_time": "2026-12-11",
+      "category": "模型动态",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber | Its browser engineers assess the findings and review fixes befor...",
+      "importance_score": 7,
+      "keywords": [
+        "GPT"
       ],
       "tags": [
         "AI 应用",
@@ -187,12 +152,8 @@
       "publish_time_source": "rss",
       "selection_reason": "recent_backfill",
       "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [
-        "ChatGPT"
-      ],
+      "companies": [],
+      "products": [],
       "financing": ""
     },
     {
@@ -225,6 +186,99 @@
       "financing": ""
     },
     {
+      "title": "国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 产业",
+      "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了 | 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的 | 而我们一开始交给AI的，也就只有一张照片",
+      "importance_score": 7,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "publish_time": "2026-12-10",
+      "category": "模型动态",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks | 2 Astra matched expert results on some simpler molecular structures",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 2026-12-09",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 产业",
+      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5 | 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，...",
+      "importance_score": 7,
+      "keywords": [
+        "大模型",
+        "Claude",
+        "Anthropic",
+        "智能体"
+      ],
+      "tags": [
+        "Agent",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Anthropic",
+        "MiniMax"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "financing": ""
+    },
+    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "source": "OpenAI",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
@@ -253,69 +307,6 @@
         "OpenAI"
       ],
       "products": [],
-      "financing": ""
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "publish_time": "2026-12-09",
-      "category": "模型动态",
-      "summary": "To get started today, open an eligible coding agent's settings and connect your personal Google AI Ultra plan",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "Agent"
-      ],
-      "tags": [
-        "Agent",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "previous_day_top",
-      "is_backfill": true,
-      "companies": [
-        "Google"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to he",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "publish_time": "2026-12-09",
-      "category": "模型动态",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "previous_day_top",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [
-        "ChatGPT"
-      ],
       "financing": ""
     }
   ]

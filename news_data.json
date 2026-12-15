@@ -1,82 +1,138 @@
 {
-  "date": "2026-12-12",
-  "update_time": "2026-12-12T22:27:58.359083+08:00",
-  "total_items": 59,
+  "date": "2026-12-16",
+  "update_time": "2026-12-16T03:14:36.314502+08:00",
+  "total_items": 54,
   "selection_summary": {
-    "today_count": 2,
-    "backfill_count": 3,
-    "previous_day_top_count": 5,
+    "today_count": 0,
+    "backfill_count": 10,
+    "previous_day_top_count": 0,
     "selected_count": 10,
-    "candidate_count": 59,
+    "candidate_count": 54,
     "dedupe_window_days": 7,
     "max_backfill_days": 3
   },
   "top_items": [
     {
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "publish_time": "2026-12-12",
-      "category": "AI 产业",
-      "summary": "jpg） 讲真，其实自打 Personal Agent 概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent | 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我 尽孝 了 | 本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries | See how frontier firms work with AI and how to prepare for agentic enterpr...",
       "importance_score": 7,
       "keywords": [
+        "AI",
         "Agent"
       ],
       "tags": [
         "Agent",
-        "AI 应用"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "today",
-      "is_backfill": false,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516713.html",
-      "publish_time": "2026-12-12",
-      "category": "AI 产业",
-      "summary": "当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗 | AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破 | 同时，通用智能正在向机器人专用模型承担的领域延伸",
-      "importance_score": 8,
-      "keywords": [
-        "大模型",
-        "AI",
-        "机器人"
-      ],
-      "tags": [
-        "具身智能",
         "大模型"
       ],
       "track": "industry",
-      "topic": "embodied_ai",
-      "source_type": "media",
+      "topic": "agent",
+      "source_type": "official",
       "discovery_source": "",
       "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "today",
-      "is_backfill": false,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
       "companies": [],
       "products": [],
       "financing": ""
     },
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "publish_time": "2026-12-11",
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "publish_time": "2026-12-15",
       "category": "模型动态",
-      "summary": "We’re introducing GPT‑6 | 3 Astra, our new flagship model for your hardest work",
+      "summary": "Early access is available for eligible Google AI Ultra subscribers on desktop web | You can map out shot lists, sync audio and narration, and make targeted f...",
       "importance_score": 7,
       "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 产业",
+      "summary": "3 Astra一记闪亮登场，又给AI圈带火了一个新玩法—— 比如X上这位老哥，直接让GPT-6 | 3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来 | 而且老哥玩得还挺细，觉得里面指挥家和观众的动作不够自然，又让AI自己去找真人视频，学习一下人家是怎么挥手的，回来...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction 模型 Brings Tabular In-Co",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publish_time": "2026-12-15",
+      "category": "AI 开发生态",
+      "summary": "It accepts a table together with text describing its columns, contents, and prediction task | It combines these descriptions with knowledge learned during LL...",
+      "importance_score": 6,
+      "keywords": [],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Built with GPT‑6 | 1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
         "GPT"
       ],
       "tags": [
@@ -96,12 +152,133 @@
       "financing": ""
     },
     {
-      "title": "OpenAI发布GPT-6.3 Astra：新增持久模式可连续工作超一天，原生支持音视频理解",
-      "source": "AIHub",
-      "url": "https://www.aihub.cn/news/gpt-6-3-astra-release",
-      "publish_time": "2026-12-11",
-      "category": "AI 资讯",
-      "summary": "2026年12月11日，OpenAI发布新一代旗舰推理模型 GPT-6 | 3 Astra已开始在ChatGPT、Codex与API中陆续上线 | 3 Astra的API模型名为gpt-6",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "You can apply to join our free access pilot waitlist or explore scientific workflows in Google Antigravity | We're expanding access to our Gemini models in G...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "0 report, analyzing 60 million global AI interactions to understand how people use tools like Gemini | Read the full report to explore how AI is shaping jobs...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular 基金会 模型",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publish_time": "2026-12-15",
+      "category": "AI 开发生态",
+      "summary": "But even the strongest foundation models have weaknesses and blind spots | We outperform leading predictive mod",
+      "importance_score": 6,
+      "keywords": [
+        "AI",
+        "基金"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型",
+        "融资与投资"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2 2026-12-13",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "publish_time": "2026-12-13",
+      "category": "AI 产业",
+      "summary": "2翻车的回应来了—— 刚刚，OpenAI正式发布新一代旗舰模型 GPT-6 | 官方号称迄今为止 最强的端到端任务模型 ，主打编程、视觉设计和专业工作 | 这次放出的整条宣传片，从头到尾都是Astra自己 独立制作 完成的",
       "importance_score": 7,
       "keywords": [
         "AI",
@@ -109,199 +286,17 @@
         "OpenAI"
       ],
       "tags": [
-        "AI 应用",
+        "模型发布",
         "大模型",
-        "公司动态"
+        "AI 应用"
       ],
       "track": "industry",
-      "topic": "ai_application",
-      "source_type": "aggregator",
+      "topic": "model_release",
+      "source_type": "media",
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
       "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [
-        "ChatGPT"
-      ],
-      "financing": ""
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "publish_time": "2026-12-11",
-      "category": "模型动态",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber | Its browser engineers assess the findings and review fixes befor...",
-      "importance_score": 7,
-      "keywords": [
-        "GPT"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516096.html",
-      "publish_time": "2026-12-09",
-      "category": "AI 产业",
-      "summary": "站在岁末，回望2026年，AI圈最出圈的一个词，或许是 “养龙虾” | 年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI | AI Coding也在这一年进一步普及，越来越多没有编程基础的人，可以借助AI把自己的想法变成真正能用的应用",
-      "importance_score": 8,
-      "keywords": [
-        "AI",
-        "智能体"
-      ],
-      "tags": [
-        "Agent",
-        "AI 应用",
-        "公司动态"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "previous_day_top",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "publish_time": "2026-12-11",
-      "category": "AI 产业",
-      "summary": "AI生成视频 这事儿，现在都已经可以 边播边改 了 | 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的 | 而我们一开始交给AI的，也就只有一张照片",
-      "importance_score": 7,
-      "keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "previous_day_top",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "publish_time": "2026-12-10",
-      "category": "模型动态",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks | 2 Astra matched expert results on some simpler molecular structures",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "OpenAI"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "previous_day_top",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 2026-12-09",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "publish_time": "2026-12-09",
-      "category": "AI 产业",
-      "summary": "今天，工信部直属单位中国信息通信研究院 （以下简称“中国信通院”） 发布2026年12月“方升”大模型基准测试结果，在针对国内外30余个大模型或智能体进行了132次系统评估后，Anthropic的Claude Fable 5 | 前十排名中，MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，...",
-      "importance_score": 7,
-      "keywords": [
-        "大模型",
-        "Claude",
-        "Anthropic",
-        "智能体"
-      ],
-      "tags": [
-        "Agent",
-        "大模型",
-        "公司动态"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "previous_day_top",
-      "is_backfill": true,
-      "companies": [
-        "Anthropic",
-        "MiniMax"
-      ],
-      "products": [
-        "Claude"
-      ],
-      "financing": ""
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "publish_time": "2026-12-09",
-      "category": "模型动态",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "OpenAI",
-        "Agent"
-      ],
-      "tags": [
-        "Agent",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "OpenAI"

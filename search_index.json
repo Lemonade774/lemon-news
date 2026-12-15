@@ -1,7 +1,159 @@
 {
-  "generated_at": "2026-12-12T22:27:58.558729+08:00",
-  "total_items": 1349,
+  "generated_at": "2026-12-16T03:14:36.464911+08:00",
+  "total_items": 1359,
   "items": [
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries | See how frontier firms work with AI and how to prepare for agentic enterpr...",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Early access is available for eligible Google AI Ultra subscribers on desktop web | You can map out shot lists, sync audio and narration, and make targeted f...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型",
+      "summary": "3 Astra一记闪亮登场，又给AI圈带火了一个新玩法—— 比如X上这位老哥，直接让GPT-6 | 3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来 | 而且老哥玩得还挺细，觉得里面指挥家和观众的动作不够自然，又让AI自己去找真人视频，学习一下人家是怎么挥手的，回来...",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction 模型 Brings Tabular In-Co",
+      "summary": "It accepts a table together with text describing its columns, contents, and prediction task | It combines these descriptions with knowledge learned during LL...",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 6,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6 | 1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "You can apply to join our free access pilot waitlist or explore scientific workflows in Google Antigravity | We're expanding access to our Gemini models in G...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "summary": "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "0 report, analyzing 60 million global AI interactions to understand how people use tools like Gemini | Read the full report to explore how AI is shaping jobs...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular 基金会 模型",
+      "summary": "But even the strongest foundation models have weaknesses and blind spots | We outperform leading predictive mod",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "publish_time": "2026-12-15",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 6,
+      "tags": [
+        "AI 应用",
+        "大模型",
+        "融资与投资"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2 2026-12-13",
+      "summary": "2翻车的回应来了—— 刚刚，OpenAI正式发布新一代旗舰模型 GPT-6 | 官方号称迄今为止 最强的端到端任务模型 ，主打编程、视觉设计和专业工作 | 这次放出的整条宣传片，从头到尾都是Astra自己 独立制作 完成的",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "publish_time": "2026-12-13",
+      "report_date": "2026-12-16",
+      "track": "industry",
+      "topic": "model_release",
+      "importance_score": 7,
+      "tags": [
+        "模型发布",
+        "大模型",
+        "AI 应用"
+      ]
+    },
     {
       "title": "京东这个Personal Agent，已经进化到替我尽孝了",
       "summary": "jpg） 讲真，其实自打 Personal Agent 概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent | 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我 尽孝 了 | 本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：",

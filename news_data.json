@@ -1,17 +1,175 @@
 {
-  "date": "2026-12-16",
-  "update_time": "2026-12-16T19:33:57.543068+08:00",
-  "total_items": 52,
+  "date": "2026-12-17",
+  "update_time": "2026-12-17T13:28:31.955444+08:00",
+  "total_items": 50,
   "selection_summary": {
     "today_count": 0,
-    "backfill_count": 10,
-    "previous_day_top_count": 0,
+    "backfill_count": 5,
+    "previous_day_top_count": 5,
     "selected_count": 10,
-    "candidate_count": 52,
+    "candidate_count": 50,
     "dedupe_window_days": 7,
     "max_backfill_days": 3
   },
   "top_items": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "publish_time": "2026-12-16",
+      "category": "模型动态",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense | At Google, protecting an AI-first world means takin...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Google 发布 Lyria 4：AI 音乐生成迈向可编辑的制作工作流",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/google-lyria-4-release",
+      "publish_time": "2026-12-15",
+      "category": "AI 资讯",
+      "summary": "2026年12月15日，Google DeepMind 正式发布新一代 AI 音乐生成模型 Lyria 4 ，并将其接入 Google Flow Music、Gemini API、Google AI Studio 和 Gemini 等产品 | 与传统 AI 音乐工具主要依靠文字提示词一次性生成歌曲不同，Lyria...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "模型发布",
+        "大模型",
+        "Agent"
+      ],
+      "track": "industry",
+      "topic": "model_release",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "publish_time": "2026-12-14",
+      "category": "模型动态",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "publish_time": "2026-12-14",
+      "category": "模型动态",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop | Dress up an elf, design your own toy, or put your own spin on a classic holi...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "AGI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "OpenAI 发布 Skydive：让 ChatGPT 实时操作 Mac，电脑任务执行速度提升超 5 倍",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/openai-skydive-release",
+      "publish_time": "2026-12-14",
+      "category": "AI 资讯",
+      "summary": "2026年12月14日，OpenAI 正式推出全新的电脑交互功能 Skydive ，将 AI 电脑操作从传统的指令执行模式推进到实时感知与连续交互 | Skydive 集成于 ChatGPT macOS 桌面应用，用户可以通过语音或文字描述任务，让 ChatGPT 实时观察屏幕，并在桌面应用中执行点击、输入和页面...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
       "source": "OpenAI",
@@ -34,7 +192,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [],
       "products": [],
@@ -62,7 +220,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "Google"
@@ -92,32 +250,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction 模型 Brings Tabular In-Co",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "publish_time": "2026-12-15",
-      "category": "AI 开发生态",
-      "summary": "It accepts a table together with text describing its columns, contents, and prediction task | It combines these descriptions with knowledge learned during LL...",
-      "importance_score": 6,
-      "keywords": [],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "ecosystem",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [],
       "products": [],
@@ -145,7 +278,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [],
       "products": [],
@@ -173,7 +306,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "Google"
@@ -181,127 +314,6 @@
       "products": [
         "Gemini"
       ],
-      "financing": ""
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "publish_time": "2026-12-15",
-      "category": "模型动态",
-      "summary": "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over...",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "Agent"
-      ],
-      "tags": [
-        "Agent",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "Google"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "publish_time": "2026-12-15",
-      "category": "模型动态",
-      "summary": "0 report, analyzing 60 million global AI interactions to understand how people use tools like Gemini | Read the full report to explore how AI is shaping jobs...",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "Gemini"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [
-        "Gemini"
-      ],
-      "financing": ""
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular 基金会 模型",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "publish_time": "2026-12-15",
-      "category": "AI 开发生态",
-      "summary": "But even the strongest foundation models have weaknesses and blind spots | We outperform leading predictive mod",
-      "importance_score": 6,
-      "keywords": [
-        "AI",
-        "基金"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型",
-        "融资与投资"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "ecosystem",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2 2026-12-13",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516739.html",
-      "publish_time": "2026-12-13",
-      "category": "AI 产业",
-      "summary": "2翻车的回应来了—— 刚刚，OpenAI正式发布新一代旗舰模型 GPT-6 | 官方号称迄今为止 最强的端到端任务模型 ，主打编程、视觉设计和专业工作 | 这次放出的整条宣传片，从头到尾都是Astra自己 独立制作 完成的",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
-      ],
-      "tags": [
-        "模型发布",
-        "大模型",
-        "AI 应用"
-      ],
-      "track": "industry",
-      "topic": "model_release",
-      "source_type": "media",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [],
       "financing": ""
     }
   ]

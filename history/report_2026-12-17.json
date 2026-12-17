@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-17",
+  "update_time": "2026-12-17T13:28:31.955444+08:00",
+  "total_items": 50,
+  "selection_summary": {
+    "today_count": 0,
+    "backfill_count": 5,
+    "previous_day_top_count": 5,
+    "selected_count": 10,
+    "candidate_count": 50,
+    "dedupe_window_days": 7,
+    "max_backfill_days": 3
+  },
+  "top_items": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "publish_time": "2026-12-16",
+      "category": "模型动态",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense | At Google, protecting an AI-first world means takin...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Google 发布 Lyria 4：AI 音乐生成迈向可编辑的制作工作流",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/google-lyria-4-release",
+      "publish_time": "2026-12-15",
+      "category": "AI 资讯",
+      "summary": "2026年12月15日，Google DeepMind 正式发布新一代 AI 音乐生成模型 Lyria 4 ，并将其接入 Google Flow Music、Gemini API、Google AI Studio 和 Gemini 等产品 | 与传统 AI 音乐工具主要依靠文字提示词一次性生成歌曲不同，Lyria...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "模型发布",
+        "大模型",
+        "Agent"
+      ],
+      "track": "industry",
+      "topic": "model_release",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "publish_time": "2026-12-14",
+      "category": "模型动态",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "publish_time": "2026-12-14",
+      "category": "模型动态",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop | Dress up an elf, design your own toy, or put your own spin on a classic holi...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "AGI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "OpenAI 发布 Skydive：让 ChatGPT 实时操作 Mac，电脑任务执行速度提升超 5 倍",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/openai-skydive-release",
+      "publish_time": "2026-12-14",
+      "category": "AI 资讯",
+      "summary": "2026年12月14日，OpenAI 正式推出全新的电脑交互功能 Skydive ，将 AI 电脑操作从传统的指令执行模式推进到实时感知与连续交互 | Skydive 集成于 ChatGPT macOS 桌面应用，用户可以通过语音或文字描述任务，让 ChatGPT 实时观察屏幕，并在桌面应用中执行点击、输入和页面...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries | See how frontier firms work with AI and how to prepare for agentic enterpr...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Early access is available for eligible Google AI Ultra subscribers on desktop web | You can map out shot lists, sync audio and narration, and make targeted f...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 产业",
+      "summary": "3 Astra一记闪亮登场，又给AI圈带火了一个新玩法—— 比如X上这位老哥，直接让GPT-6 | 3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来 | 而且老哥玩得还挺细，觉得里面指挥家和观众的动作不够自然，又让AI自己去找真人视频，学习一下人家是怎么挥手的，回来...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Built with GPT‑6 | 1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "You can apply to join our free access pilot waitlist or explore scientific workflows in Google Antigravity | We're expanding access to our Gemini models in G...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    }
+  ]
+}

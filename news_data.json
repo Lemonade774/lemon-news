@@ -1,17 +1,132 @@
 {
-  "date": "2026-12-17",
-  "update_time": "2026-12-17T13:28:31.955444+08:00",
-  "total_items": 50,
+  "date": "2026-12-18",
+  "update_time": "2026-12-18T12:53:48.634513+08:00",
+  "total_items": 46,
   "selection_summary": {
     "today_count": 0,
-    "backfill_count": 5,
-    "previous_day_top_count": 5,
+    "backfill_count": 4,
+    "previous_day_top_count": 6,
     "selected_count": 10,
-    "candidate_count": 50,
+    "candidate_count": 46,
     "dedupe_window_days": 7,
     "max_backfill_days": 3
   },
   "top_items": [
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for 模型 Handoff in Agents",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "publish_time": "2026-12-17",
+      "category": "AI 开发生态",
+      "summary": "We fine-tuned Nemotron 3 | 5 Decision to predict when a coding agent can hand off execution to a different model | Compared with using the capable model alon...",
+      "importance_score": 6,
+      "keywords": [
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publish_time": "2026-12-17",
+      "category": "模型动态",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publish_time": "2026-12-17",
+      "category": "AI 开发生态",
+      "summary": "I will leave the details of Molmo 3 to the original post and the tech report | Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebas...",
+      "importance_score": 6,
+      "keywords": [
+        "LLM",
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "publish_time": "2026-12-17",
+      "category": "AI 开发生态",
+      "summary": "Directory of 72 organizations involved in AI evaluation",
+      "importance_score": 6,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "AI 开发生态"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "source": "Google AI",
@@ -34,7 +149,7 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "Google"
@@ -67,106 +182,13 @@
       "discovery_source": "",
       "corroboration_count": 1,
       "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
+      "selection_reason": "previous_day_top",
       "is_backfill": true,
       "companies": [
         "Google"
       ],
       "products": [
         "Gemini"
-      ],
-      "financing": ""
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "publish_time": "2026-12-14",
-      "category": "模型动态",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "Agent"
-      ],
-      "tags": [
-        "Agent",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "agent",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "publish_time": "2026-12-14",
-      "category": "模型动态",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop | Dress up an elf, design your own toy, or put your own spin on a classic holi...",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "AGI",
-        "OpenAI"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [],
-      "financing": ""
-    },
-    {
-      "title": "OpenAI 发布 Skydive：让 ChatGPT 实时操作 Mac，电脑任务执行速度提升超 5 倍",
-      "source": "AIHub",
-      "url": "https://www.aihub.cn/news/openai-skydive-release",
-      "publish_time": "2026-12-14",
-      "category": "AI 资讯",
-      "summary": "2026年12月14日，OpenAI 正式推出全新的电脑交互功能 Skydive ，将 AI 电脑操作从传统的指令执行模式推进到实时感知与连续交互 | Skydive 集成于 ChatGPT macOS 桌面应用，用户可以通过语音或文字描述任务，让 ChatGPT 实时观察屏幕，并在桌面应用中执行点击、输入和页面...",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "GPT",
-        "OpenAI"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型",
-        "公司动态"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "aggregator",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "article",
-      "selection_reason": "recent_backfill",
-      "is_backfill": true,
-      "companies": [
-        "OpenAI"
-      ],
-      "products": [
-        "ChatGPT"
       ],
       "financing": ""
     },
@@ -282,38 +304,6 @@
       "is_backfill": true,
       "companies": [],
       "products": [],
-      "financing": ""
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "publish_time": "2026-12-15",
-      "category": "模型动态",
-      "summary": "You can apply to join our free access pilot waitlist or explore scientific workflows in Google Antigravity | We're expanding access to our Gemini models in G...",
-      "importance_score": 7,
-      "keywords": [
-        "AI",
-        "Gemini"
-      ],
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ],
-      "track": "industry",
-      "topic": "ai_application",
-      "source_type": "official",
-      "discovery_source": "",
-      "corroboration_count": 1,
-      "publish_time_source": "rss",
-      "selection_reason": "previous_day_top",
-      "is_backfill": true,
-      "companies": [
-        "Google"
-      ],
-      "products": [
-        "Gemini"
-      ],
       "financing": ""
     }
   ]

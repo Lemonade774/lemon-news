@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-18",
+  "update_time": "2026-12-18T12:53:48.634513+08:00",
+  "total_items": 46,
+  "selection_summary": {
+    "today_count": 0,
+    "backfill_count": 4,
+    "previous_day_top_count": 6,
+    "selected_count": 10,
+    "candidate_count": 46,
+    "dedupe_window_days": 7,
+    "max_backfill_days": 3
+  },
+  "top_items": [
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for 模型 Handoff in Agents",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "publish_time": "2026-12-17",
+      "category": "AI 开发生态",
+      "summary": "We fine-tuned Nemotron 3 | 5 Decision to predict when a coding agent can hand off execution to a different model | Compared with using the capable model alon...",
+      "importance_score": 6,
+      "keywords": [
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publish_time": "2026-12-17",
+      "category": "模型动态",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publish_time": "2026-12-17",
+      "category": "AI 开发生态",
+      "summary": "I will leave the details of Molmo 3 to the original post and the tech report | Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebas...",
+      "importance_score": 6,
+      "keywords": [
+        "LLM",
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "publish_time": "2026-12-17",
+      "category": "AI 开发生态",
+      "summary": "Directory of 72 organizations involved in AI evaluation",
+      "importance_score": 6,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "AI 开发生态"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "ecosystem",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "publish_time": "2026-12-16",
+      "category": "模型动态",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense | At Google, protecting an AI-first world means takin...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Google 发布 Lyria 4：AI 音乐生成迈向可编辑的制作工作流",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/google-lyria-4-release",
+      "publish_time": "2026-12-15",
+      "category": "AI 资讯",
+      "summary": "2026年12月15日，Google DeepMind 正式发布新一代 AI 音乐生成模型 Lyria 4 ，并将其接入 Google Flow Music、Gemini API、Google AI Studio 和 Gemini 等产品 | 与传统 AI 音乐工具主要依靠文字提示词一次性生成歌曲不同，Lyria...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Gemini"
+      ],
+      "tags": [
+        "模型发布",
+        "大模型",
+        "Agent"
+      ],
+      "track": "industry",
+      "topic": "model_release",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [
+        "Gemini"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries | See how frontier firms work with AI and how to prepare for agentic enterpr...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Early access is available for eligible Google AI Ultra subscribers on desktop web | You can map out shot lists, sync audio and narration, and make targeted f...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "Agent"
+      ],
+      "tags": [
+        "Agent",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 产业",
+      "summary": "3 Astra一记闪亮登场，又给AI圈带火了一个新玩法—— 比如X上这位老哥，直接让GPT-6 | 3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来 | 而且老哥玩得还挺细，觉得里面指挥家和观众的动作不够自然，又让AI自己去找真人视频，学习一下人家是怎么挥手的，回来...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publish_time": "2026-12-15",
+      "category": "模型动态",
+      "summary": "Built with GPT‑6 | 1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    }
+  ]
+}

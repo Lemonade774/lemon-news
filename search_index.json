@@ -1,7 +1,157 @@
 {
-  "generated_at": "2026-12-18T12:53:48.778180+08:00",
-  "total_items": 1368,
+  "generated_at": "2026-12-19T12:45:52.644998+08:00",
+  "total_items": 1377,
   "items": [
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publish_time": "2026-12-18",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic",
+      "summary": "This year, advances at the frontier transformed how people work, create, and solve problems | Read our full annual review to explore all of our open models, ...",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "publish_time": "2026-12-18",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficie",
+      "summary": "Think like high , spend like low | At high , both models achieve a solve rate of 69 | 3% (avg@3, the mean solve rate over three attempts per task)",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publish_time": "2026-12-18",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 6,
+      "tags": [
+        "AI 应用",
+        "AI 开发生态"
+      ]
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publish_time": "2026-12-18",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "summary": "她兴高采烈地说这将是她的新造型——2027年的每一天都要在脸上写一个「破」字 | 和新造型相辅相成的，还有她给自己取的新名字，「宇宙公敌破坏王」 | 按照她的解释，这个「破」有两层含义：破坏式创新，以及「搞破产了都要做仿生Agent」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "publish_time": "2026-12-18",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "2 brings full-duplex video to ChatGPT and the OpenAI API | It can see what you share while listening and responding to you in real time",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publish_time": "2026-12-18",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to 工作",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publish_time": "2026-12-18",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星 2026-12-16",
+      "summary": "一个新时代——能实时听你说话、看你屏幕、替你操作电脑的AI智能体——钢铁侠里贾维斯正在到来 | 2 驱动，不仅全开源，还支持随便换任意模型 | 而且还不光这一款，更多的开源版 Skydive 还在不断涌现",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "publish_time": "2026-12-16",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 8,
+      "tags": [
+        "Agent",
+        "大模型"
+      ]
+    },
+    {
+      "title": "OpenAI自研芯片推理性能超过英伟达！GPT参与研发 2026-12-16",
+      "summary": "刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño （墨西哥辣椒） 的首份AgentX成绩 | 在Meta的8160亿参数模型Muse Spark Open上，两套系统的P90端到端延迟只差了0 | 但在这个延迟水平下，按数据中心每兆瓦供电容量折算，OpenAI每秒能处理2210万T...",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "publish_time": "2026-12-16",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent",
+        "大模型",
+        "算力与芯片"
+      ]
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publish_time": "2026-12-17",
+      "report_date": "2026-12-19",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
     {
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for 模型 Handoff in Agents",
       "summary": "We fine-tuned Nemotron 3 | 5 Decision to predict when a coding agent can hand off execution to a different model | Compared with using the capable model alon...",
@@ -14,21 +164,6 @@
       "importance_score": 6,
       "tags": [
         "Agent",
-        "大模型"
-      ]
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "publish_time": "2026-12-17",
-      "report_date": "2026-12-18",
-      "track": "industry",
-      "topic": "ai_application",
-      "importance_score": 7,
-      "tags": [
-        "AI 应用",
         "大模型"
       ]
     },

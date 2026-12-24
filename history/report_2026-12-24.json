@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-24",
+  "update_time": "2026-12-24T13:42:48.461239+08:00",
+  "total_items": 47,
+  "selection_summary": {
+    "today_count": 1,
+    "backfill_count": 1,
+    "previous_day_top_count": 8,
+    "selected_count": 10,
+    "candidate_count": 47,
+    "dedupe_window_days": 7,
+    "max_backfill_days": 3
+  },
+  "top_items": [
+    {
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "publish_time": "2026-12-24",
+      "category": "AI 产业",
+      "summary": "盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题 | 平时聊起天气，大家对雨下得大不大多少有个概念 | 可到了给车出考题的时候，这个「大」字，又该如何定义",
+      "importance_score": 7,
+      "keywords": [
+        "智能体"
+      ],
+      "tags": [
+        "Agent"
+      ],
+      "track": "industry",
+      "topic": "agent",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "today",
+      "is_backfill": false,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical 模型 in Daybreak",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publish_time": "2026-12-21",
+      "category": "模型动态",
+      "summary": "Meet GPT-6 | 2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "recent_backfill",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "OpenAI 发布 GPT-Ada，面向科学研究与复杂工程",
+      "source": "AIHub",
+      "url": "https://www.aihub.cn/news/gpt-ada-release",
+      "publish_time": "2026-12-23",
+      "category": "AI 资讯",
+      "summary": "2026 年 12 月 21 日，OpenAI 发布前沿 AI 模型 GPT-Ada ，并同步启动 Voyager 合作计划 | 作为该计划首个开放的模型，GPT-Ada 将率先用于企业和科研机构的研发项目，帮助团队探索长期未解的科学与工程问题 | 在芯片设计测试中，OpenAI 给出书面规格和芯片面积上限，由 ...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "GPT",
+        "OpenAI"
+      ],
+      "tags": [
+        "算力与芯片",
+        "大模型",
+        "公司动态"
+      ],
+      "track": "industry",
+      "topic": "compute",
+      "source_type": "aggregator",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Ast",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publish_time": "2026-12-22",
+      "category": "模型动态",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6 | 3 Astra: stronger financial reasoning, improved financial search, company screening tools, and ex...",
+      "importance_score": 7,
+      "keywords": [
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [
+        "ChatGPT"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518730.html",
+      "publish_time": "2026-12-22",
+      "category": "AI 产业",
+      "summary": "就在刚刚，昆仑万维新一代AI音乐模型 Mureka V9 | 在第三方双盲评测平台Artificial Analysis上，人声歌曲Elo评分一口气飙升67分，力压Suno、Google Lyria等一众海内外选手， 重登全球第一 | 再看器乐榜，同样猛涨62分，一路杀到全球第二，和榜首Suno v6几乎打了个平手",
+      "importance_score": 7,
+      "keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Google"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "An 更新 on OpenAI’s approach to safety cases",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publish_time": "2026-12-22",
+      "category": "模型动态",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run | We explain how teams assess alignment, containment, and monitoring",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publish_time": "2026-12-22",
+      "category": "模型动态",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally | See how Canadian companies use AI to manage inventory and review financial documents",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "publish_time": "2026-12-22",
+      "category": "AI 产业",
+      "summary": "这才短短三天啊，Anthropic怎么能搞出这么多动静 | 周末硅谷还在轰轰烈烈地搞「去Claude化」，删库、封IP、定制反Claude许可证，各种花式抵制 | 周一美股一开盘， Anthropic股价又一度暴跌近12%，险些创下上市以来最大单日跌幅",
+      "importance_score": 7,
+      "keywords": [
+        "GPT",
+        "Claude",
+        "Anthropic"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "media",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "article",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "Anthropic"
+      ],
+      "products": [
+        "Claude"
+      ],
+      "financing": ""
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "publish_time": "2026-12-21",
+      "category": "模型动态",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve...",
+      "importance_score": 7,
+      "keywords": [
+        "AI",
+        "OpenAI"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [
+        "OpenAI"
+      ],
+      "products": [],
+      "financing": ""
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publish_time": "2026-12-21",
+      "category": "模型动态",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time",
+      "importance_score": 7,
+      "keywords": [
+        "GPT"
+      ],
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ],
+      "track": "industry",
+      "topic": "ai_application",
+      "source_type": "official",
+      "discovery_source": "",
+      "corroboration_count": 1,
+      "publish_time_source": "rss",
+      "selection_reason": "previous_day_top",
+      "is_backfill": true,
+      "companies": [],
+      "products": [],
+      "financing": ""
+    }
+  ]
+}

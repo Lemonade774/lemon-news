@@ -1,14 +1,43 @@
 {
-  "generated_at": "2026-12-23T13:39:45.162753+08:00",
-  "total_items": 1387,
+  "generated_at": "2026-12-24T13:42:48.704940+08:00",
+  "total_items": 1389,
   "items": [
+    {
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "summary": "盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题 | 平时聊起天气，大家对雨下得大不大多少有个概念 | 可到了给车出考题的时候，这个「大」字，又该如何定义",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "publish_time": "2026-12-24",
+      "report_date": "2026-12-24",
+      "track": "industry",
+      "topic": "agent",
+      "importance_score": 7,
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical 模型 in Daybreak",
+      "summary": "Meet GPT-6 | 2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publish_time": "2026-12-21",
+      "report_date": "2026-12-24",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
     {
       "title": "OpenAI 发布 GPT-Ada，面向科学研究与复杂工程",
       "summary": "2026 年 12 月 21 日，OpenAI 发布前沿 AI 模型 GPT-Ada ，并同步启动 Voyager 合作计划 | 作为该计划首个开放的模型，GPT-Ada 将率先用于企业和科研机构的研发项目，帮助团队探索长期未解的科学与工程问题 | 在芯片设计测试中，OpenAI 给出书面规格和芯片面积上限，由 ...",
       "source": "AIHub",
       "url": "https://www.aihub.cn/news/gpt-ada-release",
       "publish_time": "2026-12-23",
-      "report_date": "2026-12-23",
+      "report_date": "2026-12-24",
       "track": "industry",
       "topic": "compute",
       "importance_score": 7,
@@ -24,7 +53,7 @@
       "source": "OpenAI",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "publish_time": "2026-12-22",
-      "report_date": "2026-12-23",
+      "report_date": "2026-12-24",
       "track": "industry",
       "topic": "ai_application",
       "importance_score": 7,
@@ -39,7 +68,7 @@
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/518730.html",
       "publish_time": "2026-12-22",
-      "report_date": "2026-12-23",
+      "report_date": "2026-12-24",
       "track": "industry",
       "topic": "ai_application",
       "importance_score": 7,
@@ -54,7 +83,7 @@
       "source": "OpenAI",
       "url": "https://openai.com/index/openai-safety-cases-update",
       "publish_time": "2026-12-22",
-      "report_date": "2026-12-23",
+      "report_date": "2026-12-24",
       "track": "industry",
       "topic": "ai_application",
       "importance_score": 7,
@@ -69,7 +98,7 @@
       "source": "OpenAI",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "publish_time": "2026-12-22",
-      "report_date": "2026-12-23",
+      "report_date": "2026-12-24",
       "track": "industry",
       "topic": "ai_application",
       "importance_score": 7,
@@ -84,7 +113,37 @@
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/518477.html",
       "publish_time": "2026-12-22",
-      "report_date": "2026-12-23",
+      "report_date": "2026-12-24",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve...",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "publish_time": "2026-12-21",
+      "report_date": "2026-12-24",
+      "track": "industry",
+      "topic": "ai_application",
+      "importance_score": 7,
+      "tags": [
+        "AI 应用",
+        "大模型"
+      ]
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publish_time": "2026-12-21",
+      "report_date": "2026-12-24",
       "track": "industry",
       "topic": "ai_application",
       "importance_score": 7,
@@ -105,36 +164,6 @@
       "importance_score": 6,
       "tags": [
         "Agent"
-      ]
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve...",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/voyager",
-      "publish_time": "2026-12-21",
-      "report_date": "2026-12-23",
-      "track": "industry",
-      "topic": "ai_application",
-      "importance_score": 7,
-      "tags": [
-        "AI 应用",
-        "大模型"
-      ]
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "publish_time": "2026-12-21",
-      "report_date": "2026-12-23",
-      "track": "industry",
-      "topic": "ai_application",
-      "importance_score": 7,
-      "tags": [
-        "AI 应用",
-        "大模型"
       ]
     },
     {
